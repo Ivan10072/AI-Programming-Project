@@ -105,3 +105,7 @@ Guardrails ще бъдат няколко независими слоя; нит�
 3. **UI и streaming:** чат, списък с документи, източници, SSE, Stop и regenerate.
 4. **Hardening:** input/file guardrails, prompt-injection тестове, retrieval threshold, rate limit/timeout обработка, лимити за цена и кеширане.
 5. **Оценка и защита:** тестов набор, архитектурна диаграма, измерване на latency/usage, резервно демо и инструкции за журито.
+
+### Стартиране
+
+Ще бъде добавено след PoC.
